@@ -1,3 +1,4 @@
+// Feature tracked via Issue #1: Interactive attribution modal with keyboard accessibility
 const FALLBACK_SVG =
   "data:image/svg+xml;charset=UTF-8," +
   encodeURIComponent(
