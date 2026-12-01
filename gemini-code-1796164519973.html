@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fahad Alharbi — Creative & AI-Assisted Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Midterm Prototype • Transparent Creative Attribution</p>
+      <h1>Fahad Alharbi</h1>
+      <p class="subtitle">
+        Digital Art, Game Concept Assets & Graphic Design — clearly labeled to distinguish human craftsmanship from AI-assisted workflows.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Portfolio filters">
+      <div class="filter-group" role="group" aria-label="Filter by medium">
+        <button class="filter-btn active" data-category="all">All Projects</button>
+        <button class="filter-btn" data-category="game-concept">Game Concept Art</button>
+        <button class="filter-btn" data-category="graphic-design">Event & Graphic Design</button>
+        <button class="filter-btn" data-category="traditional">Traditional Art</button>
+        <button class="filter-btn" data-category="3d-animation">3D Animation (Empty Test)</button>
+      </div>
+    </section>
+
+    <section aria-live="polite">
+      <div id="portfolio-grid" class="portfolio-grid"></div>
+      <div id="empty-state" class="empty-state hidden">
+        <p>No projects in this category yet. Check back soon for upcoming releases.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Feature added via Issue #1 & PR #1 -->
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+      <img id="modal-img" src="" alt="" class="modal-image" />
+      <div class="modal-body">
+        <span id="modal-badge" class="badge"></span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-description" class="modal-desc"></p>
+
+        <div class="meta-box">
+          <h3>Creation & Attribution Breakdown</h3>
+          <p><strong>Tools Used:</strong> <span id="modal-tools"></span></p>
+          <p><strong>AI Contribution Level:</strong> <span id="modal-ai-level"></span></p>
+          <p id="modal-prompt-row"><strong>Representative Prompt:</strong> <code id="modal-prompt"></code></p>
+          <p><strong>Manual Student Edits:</strong> <span id="modal-edits"></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Fahad Alharbi. Built with transparent AI disclosure for Midterm Evaluation.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
